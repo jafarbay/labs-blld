@@ -1,0 +1,35 @@
+Report on dynamic used libraries by ELF executables on /bin
+
+---------- x86_64 ----------
+libc.musl-x86_64.so.1 (13 execs)
+        -> /bin/busybox
+        -> /bin/dmesg
+        -> /bin/findmnt
+        -> /bin/getopt
+        -> /bin/lsblk
+        -> /bin/lsfd
+        -> /bin/more
+        -> /bin/mount
+        -> /bin/mountpoint
+        -> /bin/pipesz
+        -> /bin/rev
+        -> /bin/umount
+        -> /bin/wdctl
+libmount.so.1 (5 execs)
+        -> /bin/findmnt
+        -> /bin/lsblk
+        -> /bin/mount
+        -> /bin/mountpoint
+        -> /bin/umount
+libsmartcols.so.1 (4 execs)
+        -> /bin/findmnt
+        -> /bin/lsblk
+        -> /bin/lsfd
+        -> /bin/wdctl
+libblkid.so.1 (2 execs)
+        -> /bin/findmnt
+        -> /bin/lsblk
+libncursesw.so.6 (2 execs)
+        -> /bin/dmesg
+        -> /bin/more
+
