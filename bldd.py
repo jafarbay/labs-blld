@@ -5,7 +5,7 @@ from collections import defaultdict
 from elftools.elf.elffile import ELFFile
 from elftools.common.exceptions import ELFError
 
-# Карта процессорных архитектур для ELF-заголовков
+# архитектуры по полю e_machine
 ARCH_MAP = {
     'EM_386': 'x86',
     'EM_X86_64': 'x86_64',
@@ -14,7 +14,7 @@ ARCH_MAP = {
 }
 
 def analyze_elf(file_path):
-    """Считывает заголовок ELF и извлекает архитектуру и зависимости (DT_NEEDED)"""
+    # читаем elf, берем архитектуру и библиотеки из DT_NEEDED
     needed_libs = []
     arch = "Unknown"
     try:
@@ -36,7 +36,7 @@ def analyze_elf(file_path):
     return arch, needed_libs
 
 def scan_directory(search_dir, target_archs):
-    """Сканирует файлы и формирует структуру: { arch: { библиотека: [исполняемые_файлы] } }"""
+    # обходим папку, собираем arch -> lib -> список файлов
     arch_to_libs = defaultdict(lambda: defaultdict(list))
 
     for root, _, files in os.walk(search_dir):
@@ -47,7 +47,7 @@ def scan_directory(search_dir, target_archs):
 
             arch, libs = analyze_elf(full_path)
             if arch and libs:
-                # Фильтрация по переданным в аргументы архитектурам
+                # если задан --arch, пропускаем лишние
                 if target_archs and arch not in target_archs:
                     continue
                 for lib in libs:
@@ -55,15 +55,15 @@ def scan_directory(search_dir, target_archs):
     return arch_to_libs
 
 def generate_report(data, search_dir, output_path):
-    """Записывает структурированный отчет в файл в строгом соответствии с ТЗ"""
+    # пишем отчет в файл
     with open(output_path, 'w', encoding='utf-8') as f:
         f.write(f"Report on dynamic used libraries by ELF executables on {search_dir}\n\n")
 
-        # Обходим по архитектурам
+        # по каждой архитектуре
         for arch in sorted(data.keys()):
             f.write(f"---------- {arch} ----------\n")
 
-            # Сортируем библиотеки внутри архитектуры по количеству исполняемых файлов (высокое -> низкое)
+            # сортируем либы по количеству файлов, от большего к меньшему
             sorted_libs = sorted(
                 data[arch].items(),
                 key=lambda x: len(x[1]),
@@ -78,7 +78,7 @@ def generate_report(data, search_dir, output_path):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="bldd (обратный ldd) — поиск исполняемых файлов, использующих общие библиотеки.",
+        description="bldd (обратный ldd), поиск исполняемых файлов, использующих общие библиотеки.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Примеры использования:
@@ -94,7 +94,7 @@ def main():
                         metavar="АРХИТЕКТУРА",
                         help="Фильтр по архитектурам: x86, x86_64, armv7, aarch64 (можно несколько через пробел)")
 
-    # Если пользователь запустил программу вообще без флагов
+    # если запустили без аргументов
     if len(sys.argv) == 1:
         print("[!] Ошибка: Не указаны обязательные параметры.\n", file=sys.stderr)
         parser.print_help()
