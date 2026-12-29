@@ -1,34 +1,57 @@
 Report on dynamic used libraries by ELF executables on /bin
 
 ---------- x86_64 ----------
-libc.so.6 (480 execs)
+libc.so.6 (639 execs)
+        -> /bin/VGAuthService
+        -> /bin/[
         -> /bin/aa-enabled
         -> /bin/aa-exec
         -> /bin/aa-features-abi
+        -> /bin/addpart
         -> /bin/appstreamcli
         -> /bin/apt
         -> /bin/apt-cache
         -> /bin/apt-cdrom
         -> /bin/apt-config
+        -> /bin/apt-extracttemplates
+        -> /bin/apt-ftparchive
         -> /bin/apt-get
         -> /bin/apt-mark
+        -> /bin/apt-sortpkgs
+        -> /bin/arch
+        -> /bin/b2sum
+        -> /bin/base32
+        -> /bin/base64
+        -> /bin/basename
+        -> /bin/basenc
         -> /bin/bash
         -> /bin/bc
-        -> /bin/bison
-        -> /bin/broadwayd
+        -> /bin/boltctl
+        -> /bin/bpftrace
+        -> /bin/bpftrace-aotrt
+        -> /bin/btrfs
+        -> /bin/btrfs-convert
+        -> /bin/btrfs-find-root
+        -> /bin/btrfs-image
+        -> /bin/btrfs-map-logical
+        -> /bin/btrfs-select-super
+        -> /bin/btrfstune
         -> /bin/busctl
-        -> /bin/bwrap
-        -> /bin/bzip2
-        -> /bin/bzip2recover
+        -> /bin/cat
         -> /bin/catman
         -> /bin/chage
         -> /bin/chattr
+        -> /bin/chcon
         -> /bin/chfn
+        -> /bin/chgrp
+        -> /bin/chmod
         -> /bin/choom
-        -> /bin/chronyc
+        -> /bin/chown
         -> /bin/chrt
         -> /bin/chsh
         -> /bin/chvt
+        -> /bin/cifsiostat
+        -> /bin/cksum
         -> /bin/clear
         -> /bin/clear_console
         -> /bin/cmp
@@ -37,61 +60,74 @@ libc.so.6 (480 execs)
         -> /bin/colcrt
         -> /bin/colrm
         -> /bin/column
-        -> /bin/coreutils
+        -> /bin/comm
+        -> /bin/cp
+        -> /bin/cpio
         -> /bin/crontab
+        -> /bin/csplit
         -> /bin/curl
-        -> /bin/cvtsudoers.ws
+        -> /bin/cut
+        -> /bin/cvtsudoers
         -> /bin/dash
+        -> /bin/date
         -> /bin/dbus-cleanup-sockets
         -> /bin/dbus-daemon
-        -> /bin/dbus-launch
         -> /bin/dbus-monitor
         -> /bin/dbus-run-session
         -> /bin/dbus-send
         -> /bin/dbus-update-activation-environment
         -> /bin/dbus-uuidgen
+        -> /bin/dbxtool
+        -> /bin/dd
         -> /bin/deallocvt
         -> /bin/debian-distro-info
+        -> /bin/delpart
+        -> /bin/delv
+        -> /bin/df
         -> /bin/diff
         -> /bin/diff3
+        -> /bin/dig
+        -> /bin/dir
+        -> /bin/dircolors
         -> /bin/dirmngr
         -> /bin/dirmngr-client
+        -> /bin/dirname
         -> /bin/dmesg
         -> /bin/dpkg
         -> /bin/dpkg-deb
         -> /bin/dpkg-divert
         -> /bin/dpkg-query
-        -> /bin/dpkg-realpath
         -> /bin/dpkg-split
         -> /bin/dpkg-statoverride
         -> /bin/dpkg-trigger
+        -> /bin/du
         -> /bin/dumpkeys
+        -> /bin/echo
         -> /bin/ed
         -> /bin/eject
+        -> /bin/env
         -> /bin/envsubst
         -> /bin/eqn
+        -> /bin/errno
+        -> /bin/expand
         -> /bin/expiry
-        -> /bin/faked-sysv
-        -> /bin/faked-tcp
+        -> /bin/expr
+        -> /bin/factor
+        -> /bin/faillog
         -> /bin/fallocate
-        -> /bin/fc-cache
-        -> /bin/fc-cat
-        -> /bin/fc-conflist
-        -> /bin/fc-list
-        -> /bin/fc-match
-        -> /bin/fc-pattern
-        -> /bin/fc-query
-        -> /bin/fc-scan
-        -> /bin/fc-validate
+        -> /bin/false
         -> /bin/fgconsole
         -> /bin/file
         -> /bin/find
         -> /bin/findmnt
-        -> /bin/flex
         -> /bin/flock
+        -> /bin/fmt
+        -> /bin/fold
         -> /bin/free
         -> /bin/fuser
         -> /bin/fusermount3
+        -> /bin/fwupdmgr
+        -> /bin/fwupdtool
         -> /bin/gapplication
         -> /bin/gawk
         -> /bin/gdbus
@@ -101,120 +137,14 @@ libc.so.6 (480 execs)
         -> /bin/getkeycodes
         -> /bin/getopt
         -> /bin/gettext
-        -> /bin/gh
         -> /bin/gio
         -> /bin/git
         -> /bin/git-shell
-        -> /bin/glycin-thumbnailer
-        -> /bin/gnu[
-        -> /bin/gnuarch
-        -> /bin/gnub2sum
-        -> /bin/gnubase32
-        -> /bin/gnubase64
-        -> /bin/gnubasename
-        -> /bin/gnubasenc
-        -> /bin/gnucat
-        -> /bin/gnuchcon
-        -> /bin/gnuchgrp
-        -> /bin/gnuchmod
-        -> /bin/gnuchown
-        -> /bin/gnucksum
-        -> /bin/gnucomm
-        -> /bin/gnucp
-        -> /bin/gnucsplit
-        -> /bin/gnucut
-        -> /bin/gnudate
-        -> /bin/gnudd
-        -> /bin/gnudf
-        -> /bin/gnudir
-        -> /bin/gnudircolors
-        -> /bin/gnudirname
-        -> /bin/gnudu
-        -> /bin/gnuecho
-        -> /bin/gnuenv
-        -> /bin/gnuexpand
-        -> /bin/gnuexpr
-        -> /bin/gnufactor
-        -> /bin/gnufalse
-        -> /bin/gnufmt
-        -> /bin/gnufold
-        -> /bin/gnugroups
-        -> /bin/gnuhead
-        -> /bin/gnuhostid
-        -> /bin/gnuid
-        -> /bin/gnuinstall
-        -> /bin/gnujoin
-        -> /bin/gnulink
-        -> /bin/gnuln
-        -> /bin/gnulogname
-        -> /bin/gnuls
-        -> /bin/gnumd5sum
-        -> /bin/gnumkdir
-        -> /bin/gnumkfifo
-        -> /bin/gnumknod
-        -> /bin/gnumktemp
-        -> /bin/gnumv
-        -> /bin/gnunice
-        -> /bin/gnunl
-        -> /bin/gnunohup
-        -> /bin/gnunproc
-        -> /bin/gnunumfmt
-        -> /bin/gnuod
-        -> /bin/gnupaste
-        -> /bin/gnupathchk
-        -> /bin/gnupinky
-        -> /bin/gnupr
-        -> /bin/gnuprintenv
-        -> /bin/gnuprintf
-        -> /bin/gnuptx
-        -> /bin/gnupwd
-        -> /bin/gnureadlink
-        -> /bin/gnurealpath
-        -> /bin/gnurm
-        -> /bin/gnurmdir
-        -> /bin/gnuruncon
-        -> /bin/gnuseq
-        -> /bin/gnusha1sum
-        -> /bin/gnusha224sum
-        -> /bin/gnusha256sum
-        -> /bin/gnusha384sum
-        -> /bin/gnusha512sum
-        -> /bin/gnushred
-        -> /bin/gnushuf
-        -> /bin/gnusleep
-        -> /bin/gnusort
-        -> /bin/gnusplit
-        -> /bin/gnustat
-        -> /bin/gnustdbuf
-        -> /bin/gnustty
-        -> /bin/gnusum
-        -> /bin/gnusync
-        -> /bin/gnutac
-        -> /bin/gnutail
-        -> /bin/gnutee
-        -> /bin/gnutest
-        -> /bin/gnutimeout
-        -> /bin/gnutouch
-        -> /bin/gnutr
-        -> /bin/gnutrue
-        -> /bin/gnutruncate
-        -> /bin/gnutsort
-        -> /bin/gnutty
-        -> /bin/gnuuname
-        -> /bin/gnuunexpand
-        -> /bin/gnuuniq
-        -> /bin/gnuunlink
-        -> /bin/gnuusers
-        -> /bin/gnuvdir
-        -> /bin/gnuwc
-        -> /bin/gnuwho
-        -> /bin/gnuwhoami
-        -> /bin/gnuyes
+        -> /bin/goaccess
         -> /bin/gpasswd
         -> /bin/gpg
         -> /bin/gpg-agent
         -> /bin/gpg-connect-agent
-        -> /bin/gpg-mail-tube
         -> /bin/gpg-wks-client
         -> /bin/gpgconf
         -> /bin/gpgparsemail
@@ -222,40 +152,64 @@ libc.so.6 (480 execs)
         -> /bin/gpgsplit
         -> /bin/gpgtar
         -> /bin/gpgv
-        -> /bin/gprofng
-        -> /bin/gprofng-archive
-        -> /bin/gprofng-collect-app
-        -> /bin/gprofng-display-src
-        -> /bin/gprofng-display-text
-        -> /bin/gprofng-gmon
+        -> /bin/gpu-manager
         -> /bin/grep
         -> /bin/gresource
         -> /bin/groff
         -> /bin/grops
         -> /bin/grotty
+        -> /bin/groups
+        -> /bin/grub-editenv
+        -> /bin/grub-file
+        -> /bin/grub-fstest
+        -> /bin/grub-glue-efi
+        -> /bin/grub-menulst2cfg
+        -> /bin/grub-mkfont
+        -> /bin/grub-mkimage
+        -> /bin/grub-mklayout
+        -> /bin/grub-mknetdir
+        -> /bin/grub-mkpasswd-pbkdf2
+        -> /bin/grub-mkrelpath
+        -> /bin/grub-mkrescue
+        -> /bin/grub-mkstandalone
+        -> /bin/grub-mount
+        -> /bin/grub-render-label
+        -> /bin/grub-script-check
+        -> /bin/grub-syslinux2cfg
         -> /bin/gsettings
-        -> /bin/gtk-builder-tool
-        -> /bin/gtk-encode-symbolic-svg
-        -> /bin/gtk-launch
-        -> /bin/gtk-query-settings
-        -> /bin/gtk4-update-icon-cache
         -> /bin/gzip
         -> /bin/hardlink
+        -> /bin/head
         -> /bin/hexdump
+        -> /bin/host
+        -> /bin/hostid
         -> /bin/hostname
         -> /bin/hostnamectl
         -> /bin/htop
         -> /bin/iconv
+        -> /bin/id
+        -> /bin/ifdata
+        -> /bin/ifne
+        -> /bin/inetutils-telnet
         -> /bin/info
         -> /bin/infocmp
+        -> /bin/install
         -> /bin/install-info
         -> /bin/ionice
+        -> /bin/iostat
         -> /bin/ip
         -> /bin/ipcmk
         -> /bin/ipcrm
         -> /bin/ipcs
+        -> /bin/ipmi_sim
+        -> /bin/ipmi_ui
+        -> /bin/ipmilan
+        -> /bin/ipmitool
         -> /bin/ischroot
+        -> /bin/isutf8
+        -> /bin/join
         -> /bin/journalctl
+        -> /bin/jq
         -> /bin/kbd_mode
         -> /bin/kbdinfo
         -> /bin/kbxutil
@@ -263,10 +217,16 @@ libc.so.6 (480 execs)
         -> /bin/kill
         -> /bin/killall
         -> /bin/kmod
+        -> /bin/kmodsign
+        -> /bin/last
+        -> /bin/lastlog
+        -> /bin/lckdo
         -> /bin/less
         -> /bin/lessecho
         -> /bin/lesskey
         -> /bin/lexgrog
+        -> /bin/link
+        -> /bin/ln
         -> /bin/lnstat
         -> /bin/loadkeys
         -> /bin/loadunimap
@@ -277,74 +237,162 @@ libc.so.6 (480 execs)
         -> /bin/logger
         -> /bin/login
         -> /bin/loginctl
+        -> /bin/logname
         -> /bin/look
+        -> /bin/lowntfs-3g
+        -> /bin/ls
         -> /bin/lsattr
         -> /bin/lsblk
         -> /bin/lscpu
         -> /bin/lshw
         -> /bin/lsipc
         -> /bin/lslocks
+        -> /bin/lslogins
+        -> /bin/lsmem
         -> /bin/lsns
         -> /bin/lsof
+        -> /bin/lspci
+        -> /bin/lsusb
         -> /bin/lzmainfo
-        -> /bin/m4
-        -> /bin/make
         -> /bin/man
         -> /bin/man-recode
         -> /bin/mandb
         -> /bin/manpath
         -> /bin/mapscrn
         -> /bin/mawk
+        -> /bin/mbimcli
         -> /bin/mcookie
+        -> /bin/md5sum
+        -> /bin/mdig
+        -> /bin/memhog
+        -> /bin/memusagestat
+        -> /bin/mesg
+        -> /bin/migratepages
+        -> /bin/migspeed
+        -> /bin/mispipe
+        -> /bin/mkdir
+        -> /bin/mkfifo
+        -> /bin/mknod
         -> /bin/mksquashfs
+        -> /bin/mktemp
+        -> /bin/mmcli
         -> /bin/more
         -> /bin/mount
         -> /bin/mountpoint
+        -> /bin/mpstat
+        -> /bin/mt-gnu
+        -> /bin/mtr
+        -> /bin/mtr-packet
+        -> /bin/mv
         -> /bin/namei
         -> /bin/nano
         -> /bin/nc.openbsd
-        -> /bin/netshaper
         -> /bin/networkctl
+        -> /bin/newgrp
         -> /bin/ngettext
+        -> /bin/nice
+        -> /bin/nl
+        -> /bin/nohup
+        -> /bin/nproc
         -> /bin/nsenter
+        -> /bin/nslookup
         -> /bin/nstat
+        -> /bin/nsupdate
+        -> /bin/ntfs-3g
+        -> /bin/ntfs-3g.probe
+        -> /bin/ntfscat
+        -> /bin/ntfscluster
+        -> /bin/ntfscmp
+        -> /bin/ntfsdecrypt
+        -> /bin/ntfsfallocate
+        -> /bin/ntfsfix
+        -> /bin/ntfsinfo
+        -> /bin/ntfsls
+        -> /bin/ntfsmove
+        -> /bin/ntfsrecover
+        -> /bin/ntfssecaudit
+        -> /bin/ntfstruncate
+        -> /bin/ntfsusermap
+        -> /bin/ntfswipe
+        -> /bin/numactl
+        -> /bin/numastat
+        -> /bin/numfmt
+        -> /bin/od
+        -> /bin/openipmi_eventd
+        -> /bin/openipmicmd
+        -> /bin/openipmish
         -> /bin/openssl
         -> /bin/openvt
+        -> /bin/parallel
         -> /bin/partx
         -> /bin/passwd
+        -> /bin/paste
         -> /bin/patch
+        -> /bin/pathchk
+        -> /bin/pee
         -> /bin/peekfd
         -> /bin/perl
-        -> /bin/perl5.40-x86_64-linux-gnu
-        -> /bin/perl5.40.1
+        -> /bin/perl5.38-x86_64-linux-gnu
+        -> /bin/perl5.38.2
         -> /bin/pgrep
         -> /bin/pic
+        -> /bin/pidstat
         -> /bin/pidwait
         -> /bin/pinentry-curses
         -> /bin/ping
+        -> /bin/pinky
         -> /bin/pkaction
         -> /bin/pkcheck
-        -> /bin/pkgcli
+        -> /bin/pkcon
+        -> /bin/pkmon
         -> /bin/pkttyagent
         -> /bin/pldd
+        -> /bin/plymouth
         -> /bin/pmap
+        -> /bin/pr
         -> /bin/preconv
+        -> /bin/printenv
+        -> /bin/printf
         -> /bin/prlimit
+        -> /bin/prometheus
+        -> /bin/prometheus-node-exporter
+        -> /bin/promtool
         -> /bin/prtstat
         -> /bin/ps
         -> /bin/psfxtable
         -> /bin/pslog
         -> /bin/pstree
+        -> /bin/ptx
+        -> /bin/pwd
         -> /bin/pwdx
-        -> /bin/python3.14
+        -> /bin/python3.12
+        -> /bin/pzstd
+        -> /bin/qmi-firmware-update
+        -> /bin/qmicli
         -> /bin/rdma
+        -> /bin/readlink
+        -> /bin/realpath
+        -> /bin/rename.ul
         -> /bin/renice
         -> /bin/resizecons
+        -> /bin/resizepart
         -> /bin/resolvectl
         -> /bin/rev
+        -> /bin/rm
+        -> /bin/rmcp_ping
+        -> /bin/rmdir
         -> /bin/rpcgen
         -> /bin/rsync
         -> /bin/run-parts
+        -> /bin/runcon
+        -> /bin/sadf
+        -> /bin/sar.sysstat
+        -> /bin/sbattach
+        -> /bin/sbkeysync
+        -> /bin/sbsiglist
+        -> /bin/sbsign
+        -> /bin/sbvarsign
+        -> /bin/sbverify
         -> /bin/scalar
         -> /bin/scp
         -> /bin/screen
@@ -353,34 +401,126 @@ libc.so.6 (480 execs)
         -> /bin/scriptlive
         -> /bin/scriptreplay
         -> /bin/sdiff
+        -> /bin/sdrcomp
         -> /bin/sed
+        -> /bin/seq
         -> /bin/setarch
         -> /bin/setfont
         -> /bin/setkeycodes
         -> /bin/setleds
         -> /bin/setlogcons
         -> /bin/setmetamode
+        -> /bin/setpci
         -> /bin/setpriv
         -> /bin/setsid
         -> /bin/setterm
         -> /bin/sftp
+        -> /bin/sg_bg_ctl
+        -> /bin/sg_compare_and_write
+        -> /bin/sg_copy_results
+        -> /bin/sg_dd
+        -> /bin/sg_decode_sense
+        -> /bin/sg_emc_trespass
+        -> /bin/sg_format
+        -> /bin/sg_get_config
+        -> /bin/sg_get_elem_status
+        -> /bin/sg_get_lba_status
+        -> /bin/sg_ident
+        -> /bin/sg_inq
+        -> /bin/sg_logs
+        -> /bin/sg_luns
+        -> /bin/sg_map
+        -> /bin/sg_map26
+        -> /bin/sg_modes
+        -> /bin/sg_opcodes
+        -> /bin/sg_persist
+        -> /bin/sg_prevent
+        -> /bin/sg_raw
+        -> /bin/sg_rbuf
+        -> /bin/sg_rdac
+        -> /bin/sg_read
+        -> /bin/sg_read_attr
+        -> /bin/sg_read_block_limits
+        -> /bin/sg_read_buffer
+        -> /bin/sg_read_long
+        -> /bin/sg_readcap
+        -> /bin/sg_reassign
+        -> /bin/sg_referrals
+        -> /bin/sg_rep_pip
+        -> /bin/sg_rep_zones
+        -> /bin/sg_requests
+        -> /bin/sg_reset
+        -> /bin/sg_reset_wp
+        -> /bin/sg_rmsn
+        -> /bin/sg_rtpg
+        -> /bin/sg_safte
+        -> /bin/sg_sanitize
+        -> /bin/sg_sat_identify
+        -> /bin/sg_sat_phy_event
+        -> /bin/sg_sat_read_gplog
+        -> /bin/sg_sat_set_features
+        -> /bin/sg_scan
+        -> /bin/sg_seek
+        -> /bin/sg_senddiag
+        -> /bin/sg_ses
+        -> /bin/sg_ses_microcode
+        -> /bin/sg_start
+        -> /bin/sg_stpg
+        -> /bin/sg_stream_ctl
+        -> /bin/sg_sync
+        -> /bin/sg_test_rwbuf
+        -> /bin/sg_timestamp
+        -> /bin/sg_turs
+        -> /bin/sg_unmap
+        -> /bin/sg_verify
+        -> /bin/sg_vpd
+        -> /bin/sg_wr_mode
+        -> /bin/sg_write_buffer
+        -> /bin/sg_write_long
+        -> /bin/sg_write_same
+        -> /bin/sg_write_verify
+        -> /bin/sg_write_x
+        -> /bin/sg_xcopy
+        -> /bin/sg_zone
+        -> /bin/sginfo
+        -> /bin/sgm_dd
+        -> /bin/sgp_dd
+        -> /bin/sha1sum
+        -> /bin/sha224sum
+        -> /bin/sha256sum
+        -> /bin/sha384sum
+        -> /bin/sha512sum
         -> /bin/showconsolefont
         -> /bin/showkey
+        -> /bin/shred
+        -> /bin/shuf
         -> /bin/skill
         -> /bin/slabtop
+        -> /bin/sleep
         -> /bin/snap
         -> /bin/snapfuse
         -> /bin/soelim
+        -> /bin/solterm
+        -> /bin/sort
+        -> /bin/split
         -> /bin/splitfont
+        -> /bin/sponge
+        -> /bin/sprof
         -> /bin/ss
         -> /bin/ssh
         -> /bin/ssh-add
         -> /bin/ssh-agent
         -> /bin/ssh-keygen
         -> /bin/ssh-keyscan
+        -> /bin/stat
+        -> /bin/stdbuf
+        -> /bin/strace
+        -> /bin/stty
         -> /bin/su
-        -> /bin/sudo.ws
-        -> /bin/sudoreplay.ws
+        -> /bin/sudo
+        -> /bin/sudoreplay
+        -> /bin/sum
+        -> /bin/sync
         -> /bin/systemctl
         -> /bin/systemd-ac-power
         -> /bin/systemd-analyze
@@ -400,10 +540,9 @@ libc.so.6 (480 execs)
         -> /bin/systemd-inhibit
         -> /bin/systemd-machine-id-setup
         -> /bin/systemd-mount
-        -> /bin/systemd-mute-console
         -> /bin/systemd-notify
         -> /bin/systemd-path
-        -> /bin/systemd-pty-forward
+        -> /bin/systemd-repart
         -> /bin/systemd-run
         -> /bin/systemd-socket-activate
         -> /bin/systemd-stdio-bridge
@@ -411,78 +550,206 @@ libc.so.6 (480 execs)
         -> /bin/systemd-sysusers
         -> /bin/systemd-tmpfiles
         -> /bin/systemd-tty-ask-password-agent
-        -> /bin/systemd-vpick
         -> /bin/tabs
+        -> /bin/tac
+        -> /bin/tail
+        -> /bin/tapestat
         -> /bin/tar
         -> /bin/taskset
         -> /bin/tbl
+        -> /bin/tclsh8.6
+        -> /bin/tcpdump
+        -> /bin/tee
         -> /bin/tempfile
+        -> /bin/test
         -> /bin/tic
         -> /bin/time
         -> /bin/timedatectl
+        -> /bin/timeout
         -> /bin/tload
         -> /bin/tmux
+        -> /bin/tnftp
         -> /bin/toe
         -> /bin/top
+        -> /bin/touch
         -> /bin/tput
+        -> /bin/tr
+        -> /bin/trace-cmd
+        -> /bin/tracepath
         -> /bin/troff
+        -> /bin/true
+        -> /bin/truncate
         -> /bin/tset
+        -> /bin/tsort
+        -> /bin/tty
         -> /bin/ubuntu-distro-info
-        -> /bin/ubuntu-insights
         -> /bin/uclampset
         -> /bin/udevadm
+        -> /bin/udisksctl
         -> /bin/ul
         -> /bin/umount
+        -> /bin/uname
+        -> /bin/unexpand
+        -> /bin/uniq
+        -> /bin/unlink
         -> /bin/unshare
         -> /bin/unsquashfs
         -> /bin/update-alternatives
         -> /bin/update-mime-database
+        -> /bin/upower
         -> /bin/uptime
-        -> /bin/user-session-migration
+        -> /bin/usbhid-dump
+        -> /bin/usbreset
+        -> /bin/users
+        -> /bin/utmpdump
+        -> /bin/uuidgen
+        -> /bin/uuidparse
         -> /bin/varlinkctl
+        -> /bin/vdir
         -> /bin/vim.basic
         -> /bin/vim.tiny
+        -> /bin/vmhgfs-fuse
         -> /bin/vmstat
+        -> /bin/vmtoolsd
+        -> /bin/vmware-alias-import
+        -> /bin/vmware-checkvm
+        -> /bin/vmware-hgfsclient
+        -> /bin/vmware-namespace-cmd
+        -> /bin/vmware-rpctool
+        -> /bin/vmware-toolbox-cmd
+        -> /bin/vmware-vgauth-cmd
+        -> /bin/vmware-vmblock-fuse
+        -> /bin/vmware-xferlogs
         -> /bin/w
         -> /bin/wall
         -> /bin/watch
         -> /bin/watchgnupg
+        -> /bin/wc
+        -> /bin/wdctl
         -> /bin/wget
         -> /bin/whatis
         -> /bin/whereis
         -> /bin/whiptail
-        -> /bin/x86_64-linux-gnu-addr2line
-        -> /bin/x86_64-linux-gnu-ar
-        -> /bin/x86_64-linux-gnu-as
-        -> /bin/x86_64-linux-gnu-c++filt
-        -> /bin/x86_64-linux-gnu-cpp-15
-        -> /bin/x86_64-linux-gnu-elfedit
-        -> /bin/x86_64-linux-gnu-g++-15
-        -> /bin/x86_64-linux-gnu-gcc-15
-        -> /bin/x86_64-linux-gnu-gcc-ar-15
-        -> /bin/x86_64-linux-gnu-gcc-nm-15
-        -> /bin/x86_64-linux-gnu-gcc-ranlib-15
-        -> /bin/x86_64-linux-gnu-gcov-15
-        -> /bin/x86_64-linux-gnu-gcov-dump-15
-        -> /bin/x86_64-linux-gnu-gcov-tool-15
-        -> /bin/x86_64-linux-gnu-gprof
-        -> /bin/x86_64-linux-gnu-ld.bfd
-        -> /bin/x86_64-linux-gnu-lto-dump-15
-        -> /bin/x86_64-linux-gnu-nm
-        -> /bin/x86_64-linux-gnu-objcopy
-        -> /bin/x86_64-linux-gnu-objdump
-        -> /bin/x86_64-linux-gnu-ranlib
-        -> /bin/x86_64-linux-gnu-readelf
-        -> /bin/x86_64-linux-gnu-size
-        -> /bin/x86_64-linux-gnu-strings
-        -> /bin/x86_64-linux-gnu-strip
+        -> /bin/who
+        -> /bin/whoami
+        -> /bin/write
         -> /bin/xargs
         -> /bin/xauth
         -> /bin/xdg-user-dirs-update
         -> /bin/xxd
         -> /bin/xz
+        -> /bin/yes
         -> /bin/zdump
-libsystemd-shared-259.so (42 execs)
+        -> /bin/zstd
+libsgutils2-1.46.so.2 (68 execs)
+        -> /bin/sg_bg_ctl
+        -> /bin/sg_compare_and_write
+        -> /bin/sg_copy_results
+        -> /bin/sg_dd
+        -> /bin/sg_decode_sense
+        -> /bin/sg_emc_trespass
+        -> /bin/sg_format
+        -> /bin/sg_get_config
+        -> /bin/sg_get_elem_status
+        -> /bin/sg_get_lba_status
+        -> /bin/sg_ident
+        -> /bin/sg_inq
+        -> /bin/sg_logs
+        -> /bin/sg_luns
+        -> /bin/sg_map
+        -> /bin/sg_modes
+        -> /bin/sg_opcodes
+        -> /bin/sg_persist
+        -> /bin/sg_prevent
+        -> /bin/sg_raw
+        -> /bin/sg_rbuf
+        -> /bin/sg_rdac
+        -> /bin/sg_read
+        -> /bin/sg_read_attr
+        -> /bin/sg_read_block_limits
+        -> /bin/sg_read_buffer
+        -> /bin/sg_read_long
+        -> /bin/sg_readcap
+        -> /bin/sg_reassign
+        -> /bin/sg_referrals
+        -> /bin/sg_rep_pip
+        -> /bin/sg_rep_zones
+        -> /bin/sg_requests
+        -> /bin/sg_reset_wp
+        -> /bin/sg_rmsn
+        -> /bin/sg_rtpg
+        -> /bin/sg_safte
+        -> /bin/sg_sanitize
+        -> /bin/sg_sat_identify
+        -> /bin/sg_sat_phy_event
+        -> /bin/sg_sat_read_gplog
+        -> /bin/sg_sat_set_features
+        -> /bin/sg_scan
+        -> /bin/sg_seek
+        -> /bin/sg_senddiag
+        -> /bin/sg_ses
+        -> /bin/sg_ses_microcode
+        -> /bin/sg_start
+        -> /bin/sg_stpg
+        -> /bin/sg_stream_ctl
+        -> /bin/sg_sync
+        -> /bin/sg_test_rwbuf
+        -> /bin/sg_timestamp
+        -> /bin/sg_turs
+        -> /bin/sg_unmap
+        -> /bin/sg_verify
+        -> /bin/sg_vpd
+        -> /bin/sg_wr_mode
+        -> /bin/sg_write_buffer
+        -> /bin/sg_write_long
+        -> /bin/sg_write_same
+        -> /bin/sg_write_verify
+        -> /bin/sg_write_x
+        -> /bin/sg_xcopy
+        -> /bin/sg_zone
+        -> /bin/sginfo
+        -> /bin/sgm_dd
+        -> /bin/sgp_dd
+libselinux.so.1 (38 execs)
+        -> /bin/chage
+        -> /bin/chcon
+        -> /bin/chfn
+        -> /bin/chsh
+        -> /bin/cp
+        -> /bin/dbus-daemon
+        -> /bin/dir
+        -> /bin/dpkg
+        -> /bin/dpkg-statoverride
+        -> /bin/find
+        -> /bin/gpasswd
+        -> /bin/id
+        -> /bin/install
+        -> /bin/ls
+        -> /bin/lslogins
+        -> /bin/lsof
+        -> /bin/mkdir
+        -> /bin/mkfifo
+        -> /bin/mknod
+        -> /bin/mount
+        -> /bin/mv
+        -> /bin/namei
+        -> /bin/nsenter
+        -> /bin/passwd
+        -> /bin/runcon
+        -> /bin/sed
+        -> /bin/ss
+        -> /bin/ssh
+        -> /bin/ssh-keygen
+        -> /bin/stat
+        -> /bin/sudo
+        -> /bin/systemctl
+        -> /bin/systemd-hwdb
+        -> /bin/tar
+        -> /bin/udevadm
+        -> /bin/vdir
+        -> /bin/vim.basic
+        -> /bin/vim.tiny
+libsystemd-shared-255.so (37 execs)
         -> /bin/busctl
         -> /bin/hostnamectl
         -> /bin/journalctl
@@ -491,7 +758,6 @@ libsystemd-shared-259.so (42 execs)
         -> /bin/loginctl
         -> /bin/networkctl
         -> /bin/resolvectl
-        -> /bin/systemctl
         -> /bin/systemd-ac-power
         -> /bin/systemd-analyze
         -> /bin/systemd-ask-password
@@ -505,15 +771,13 @@ libsystemd-shared-259.so (42 execs)
         -> /bin/systemd-detect-virt
         -> /bin/systemd-escape
         -> /bin/systemd-firstboot
-        -> /bin/systemd-hwdb
         -> /bin/systemd-id128
         -> /bin/systemd-inhibit
         -> /bin/systemd-machine-id-setup
         -> /bin/systemd-mount
-        -> /bin/systemd-mute-console
         -> /bin/systemd-notify
         -> /bin/systemd-path
-        -> /bin/systemd-pty-forward
+        -> /bin/systemd-repart
         -> /bin/systemd-run
         -> /bin/systemd-socket-activate
         -> /bin/systemd-stdio-bridge
@@ -521,60 +785,88 @@ libsystemd-shared-259.so (42 execs)
         -> /bin/systemd-sysusers
         -> /bin/systemd-tmpfiles
         -> /bin/systemd-tty-ask-password-agent
-        -> /bin/systemd-vpick
         -> /bin/timedatectl
-        -> /bin/udevadm
         -> /bin/varlinkctl
-libselinux.so.1 (37 execs)
-        -> /bin/bwrap
-        -> /bin/chage
-        -> /bin/chfn
-        -> /bin/chsh
-        -> /bin/coreutils
-        -> /bin/dbus-daemon
-        -> /bin/dpkg
-        -> /bin/dpkg-statoverride
-        -> /bin/find
-        -> /bin/gnuchcon
-        -> /bin/gnucp
-        -> /bin/gnudir
-        -> /bin/gnuid
-        -> /bin/gnuinstall
-        -> /bin/gnuls
-        -> /bin/gnumkdir
-        -> /bin/gnumkfifo
-        -> /bin/gnumknod
-        -> /bin/gnumv
-        -> /bin/gnuruncon
-        -> /bin/gnustat
-        -> /bin/gnuvdir
-        -> /bin/gpasswd
-        -> /bin/ip
-        -> /bin/lsof
-        -> /bin/mount
-        -> /bin/namei
-        -> /bin/nsenter
-        -> /bin/passwd
-        -> /bin/sed
-        -> /bin/ss
+libcrypto.so.3 (32 execs)
+        -> /bin/VGAuthService
+        -> /bin/cksum
+        -> /bin/goaccess
+        -> /bin/ipmitool
+        -> /bin/kmod
+        -> /bin/kmodsign
+        -> /bin/md5sum
+        -> /bin/openssl
+        -> /bin/rsync
+        -> /bin/sbattach
+        -> /bin/sbkeysync
+        -> /bin/sbsign
+        -> /bin/sbvarsign
+        -> /bin/sbverify
+        -> /bin/sha1sum
+        -> /bin/sha224sum
+        -> /bin/sha256sum
+        -> /bin/sha384sum
+        -> /bin/sha512sum
+        -> /bin/sort
         -> /bin/ssh
+        -> /bin/ssh-add
+        -> /bin/ssh-agent
         -> /bin/ssh-keygen
-        -> /bin/sudo.ws
-        -> /bin/tar
-        -> /bin/vim.basic
-        -> /bin/vim.tiny
-libtinfo.so.6 (28 execs)
+        -> /bin/ssh-keyscan
+        -> /bin/systemctl
+        -> /bin/systemd-cryptenroll
+        -> /bin/systemd-cryptsetup
+        -> /bin/systemd-repart
+        -> /bin/tcpdump
+        -> /bin/tnftp
+        -> /bin/wget
+libglib-2.0.so.0 (32 execs)
+        -> /bin/VGAuthService
+        -> /bin/appstreamcli
+        -> /bin/boltctl
+        -> /bin/dbxtool
+        -> /bin/fwupdmgr
+        -> /bin/fwupdtool
+        -> /bin/gapplication
+        -> /bin/gdbus
+        -> /bin/gio
+        -> /bin/gresource
+        -> /bin/gsettings
+        -> /bin/mbimcli
+        -> /bin/mmcli
+        -> /bin/pkaction
+        -> /bin/pkcheck
+        -> /bin/pkcon
+        -> /bin/pkmon
+        -> /bin/pkttyagent
+        -> /bin/qmi-firmware-update
+        -> /bin/qmicli
+        -> /bin/udisksctl
+        -> /bin/update-mime-database
+        -> /bin/upower
+        -> /bin/vmhgfs-fuse
+        -> /bin/vmtoolsd
+        -> /bin/vmware-alias-import
+        -> /bin/vmware-checkvm
+        -> /bin/vmware-hgfsclient
+        -> /bin/vmware-namespace-cmd
+        -> /bin/vmware-toolbox-cmd
+        -> /bin/vmware-vgauth-cmd
+        -> /bin/vmware-xferlogs
+libtinfo.so.6 (30 execs)
         -> /bin/bash
         -> /bin/clear
         -> /bin/clear_console
         -> /bin/dmesg
+        -> /bin/goaccess
         -> /bin/hexdump
         -> /bin/htop
+        -> /bin/inetutils-telnet
         -> /bin/info
         -> /bin/infocmp
         -> /bin/less
-        -> /bin/lsblk
         -> /bin/more
+        -> /bin/mtr
         -> /bin/nano
         -> /bin/pinentry-curses
         -> /bin/pstree
@@ -592,33 +884,11 @@ libtinfo.so.6 (28 execs)
         -> /bin/vim.basic
         -> /bin/vim.tiny
         -> /bin/watch
-libgcc_s.so.1 (25 execs)
-        -> /bin/apt
-        -> /bin/apt-cache
-        -> /bin/apt-cdrom
-        -> /bin/apt-config
-        -> /bin/apt-get
-        -> /bin/apt-mark
-        -> /bin/coreutils
-        -> /bin/eqn
-        -> /bin/glycin-thumbnailer
-        -> /bin/gprofng
-        -> /bin/gprofng-archive
-        -> /bin/gprofng-collect-app
-        -> /bin/gprofng-display-src
-        -> /bin/gprofng-display-text
-        -> /bin/gprofng-gmon
-        -> /bin/groff
-        -> /bin/grops
-        -> /bin/grotty
-        -> /bin/lshw
-        -> /bin/pic
-        -> /bin/preconv
-        -> /bin/soelim
-        -> /bin/tbl
-        -> /bin/troff
-        -> /bin/update-mime-database
-libz.so.1 (25 execs)
+libz.so.1 (26 execs)
+        -> /bin/bpftrace
+        -> /bin/bpftrace-aotrt
+        -> /bin/btrfs
+        -> /bin/btrfs-image
         -> /bin/curl
         -> /bin/dpkg-deb
         -> /bin/git
@@ -631,147 +901,231 @@ libz.so.1 (25 execs)
         -> /bin/man-recode
         -> /bin/mandb
         -> /bin/mksquashfs
-        -> /bin/python3.14
+        -> /bin/python3.12
         -> /bin/rsync
         -> /bin/scalar
         -> /bin/snapfuse
         -> /bin/ssh
         -> /bin/ssh-keyscan
-        -> /bin/sudoreplay.ws
+        -> /bin/sudoreplay
         -> /bin/unsquashfs
         -> /bin/wget
-        -> /bin/x86_64-linux-gnu-as
-        -> /bin/x86_64-linux-gnu-gcov-15
-        -> /bin/x86_64-linux-gnu-lto-dump-15
-        -> /bin/x86_64-linux-gnu-readelf
-libstdc++.so.6 (23 execs)
-        -> /bin/apt
-        -> /bin/apt-cache
-        -> /bin/apt-cdrom
-        -> /bin/apt-config
-        -> /bin/apt-get
-        -> /bin/apt-mark
-        -> /bin/eqn
-        -> /bin/gprofng
-        -> /bin/gprofng-archive
-        -> /bin/gprofng-collect-app
-        -> /bin/gprofng-display-src
-        -> /bin/gprofng-display-text
-        -> /bin/gprofng-gmon
-        -> /bin/groff
-        -> /bin/grops
-        -> /bin/grotty
-        -> /bin/lshw
-        -> /bin/pic
-        -> /bin/preconv
-        -> /bin/soelim
-        -> /bin/tbl
-        -> /bin/troff
-        -> /bin/update-mime-database
-libm.so.6 (21 execs)
-        -> /bin/chronyc
-        -> /bin/coreutils
-        -> /bin/find
-        -> /bin/flex
+        -> /bin/zstd
+libm.so.6 (24 execs)
+        -> /bin/apt-ftparchive
+        -> /bin/bpftrace-aotrt
         -> /bin/gawk
+        -> /bin/gpu-manager
         -> /bin/grops
         -> /bin/htop
+        -> /bin/ipmitool
         -> /bin/mawk
         -> /bin/mksquashfs
+        -> /bin/mtr
         -> /bin/nstat
         -> /bin/perl
-        -> /bin/perl5.40.1
+        -> /bin/perl5.38.2
         -> /bin/pic
-        -> /bin/python3.14
+        -> /bin/python3.12
+        -> /bin/resolvectl
+        -> /bin/sdrcomp
+        -> /bin/systemctl
         -> /bin/timedatectl
         -> /bin/tmux
         -> /bin/troff
         -> /bin/unsquashfs
         -> /bin/vim.basic
         -> /bin/vim.tiny
-        -> /bin/x86_64-linux-gnu-lto-dump-15
-libbfd-2.46-system.so (19 execs)
-        -> /bin/gprofng
-        -> /bin/gprofng-archive
-        -> /bin/gprofng-collect-app
-        -> /bin/gprofng-display-src
-        -> /bin/gprofng-display-text
-        -> /bin/gprofng-gmon
-        -> /bin/x86_64-linux-gnu-addr2line
-        -> /bin/x86_64-linux-gnu-ar
-        -> /bin/x86_64-linux-gnu-as
-        -> /bin/x86_64-linux-gnu-c++filt
-        -> /bin/x86_64-linux-gnu-gprof
-        -> /bin/x86_64-linux-gnu-ld.bfd
-        -> /bin/x86_64-linux-gnu-nm
-        -> /bin/x86_64-linux-gnu-objcopy
-        -> /bin/x86_64-linux-gnu-objdump
-        -> /bin/x86_64-linux-gnu-ranlib
-        -> /bin/x86_64-linux-gnu-size
-        -> /bin/x86_64-linux-gnu-strings
-        -> /bin/x86_64-linux-gnu-strip
-libglib-2.0.so.0 (19 execs)
+libgobject-2.0.so.0 (23 execs)
         -> /bin/appstreamcli
-        -> /bin/broadwayd
+        -> /bin/boltctl
+        -> /bin/dbxtool
+        -> /bin/fwupdmgr
+        -> /bin/fwupdtool
         -> /bin/gapplication
         -> /bin/gdbus
         -> /bin/gio
-        -> /bin/glycin-thumbnailer
         -> /bin/gresource
         -> /bin/gsettings
-        -> /bin/gtk-builder-tool
-        -> /bin/gtk-encode-symbolic-svg
-        -> /bin/gtk-launch
-        -> /bin/gtk-query-settings
-        -> /bin/gtk4-update-icon-cache
+        -> /bin/mbimcli
+        -> /bin/mmcli
         -> /bin/pkaction
         -> /bin/pkcheck
-        -> /bin/pkgcli
+        -> /bin/pkcon
+        -> /bin/pkmon
         -> /bin/pkttyagent
+        -> /bin/qmi-firmware-update
+        -> /bin/qmicli
+        -> /bin/udisksctl
+        -> /bin/upower
+        -> /bin/vmtoolsd
+        -> /bin/vmware-toolbox-cmd
+libstdc++.so.6 (23 execs)
+        -> /bin/apt
+        -> /bin/apt-cache
+        -> /bin/apt-cdrom
+        -> /bin/apt-config
+        -> /bin/apt-extracttemplates
+        -> /bin/apt-ftparchive
+        -> /bin/apt-get
+        -> /bin/apt-mark
+        -> /bin/apt-sortpkgs
+        -> /bin/bpftrace
+        -> /bin/bpftrace-aotrt
+        -> /bin/eqn
+        -> /bin/groff
+        -> /bin/grops
+        -> /bin/grotty
+        -> /bin/lshw
+        -> /bin/pic
+        -> /bin/preconv
+        -> /bin/pzstd
+        -> /bin/soelim
+        -> /bin/tbl
+        -> /bin/troff
         -> /bin/update-mime-database
-        -> /bin/user-session-migration
-libcrypto.so.3 (17 execs)
-        -> /bin/gnucksum
-        -> /bin/gnumd5sum
-        -> /bin/gnusha1sum
-        -> /bin/gnusha224sum
-        -> /bin/gnusha256sum
-        -> /bin/gnusha384sum
-        -> /bin/gnusha512sum
-        -> /bin/kmod
-        -> /bin/openssl
-        -> /bin/rsync
-        -> /bin/ssh
-        -> /bin/ssh-add
-        -> /bin/ssh-agent
-        -> /bin/ssh-keygen
-        -> /bin/ssh-keyscan
-        -> /bin/systemd-cryptenroll
-        -> /bin/systemd-cryptsetup
-libgobject-2.0.so.0 (16 execs)
+libgcc_s.so.1 (23 execs)
+        -> /bin/apt
+        -> /bin/apt-cache
+        -> /bin/apt-cdrom
+        -> /bin/apt-config
+        -> /bin/apt-extracttemplates
+        -> /bin/apt-ftparchive
+        -> /bin/apt-get
+        -> /bin/apt-mark
+        -> /bin/apt-sortpkgs
+        -> /bin/bpftrace
+        -> /bin/bpftrace-aotrt
+        -> /bin/eqn
+        -> /bin/groff
+        -> /bin/grops
+        -> /bin/grotty
+        -> /bin/lshw
+        -> /bin/pic
+        -> /bin/preconv
+        -> /bin/pzstd
+        -> /bin/soelim
+        -> /bin/tbl
+        -> /bin/troff
+        -> /bin/update-mime-database
+libntfs-3g.so.89 (17 execs)
+        -> /bin/lowntfs-3g
+        -> /bin/ntfs-3g
+        -> /bin/ntfs-3g.probe
+        -> /bin/ntfscat
+        -> /bin/ntfscluster
+        -> /bin/ntfscmp
+        -> /bin/ntfsdecrypt
+        -> /bin/ntfsfallocate
+        -> /bin/ntfsfix
+        -> /bin/ntfsinfo
+        -> /bin/ntfsls
+        -> /bin/ntfsmove
+        -> /bin/ntfsrecover
+        -> /bin/ntfssecaudit
+        -> /bin/ntfstruncate
+        -> /bin/ntfsusermap
+        -> /bin/ntfswipe
+libgio-2.0.so.0 (17 execs)
         -> /bin/appstreamcli
-        -> /bin/broadwayd
+        -> /bin/boltctl
+        -> /bin/dbxtool
+        -> /bin/fwupdmgr
+        -> /bin/fwupdtool
         -> /bin/gapplication
         -> /bin/gdbus
         -> /bin/gio
-        -> /bin/glycin-thumbnailer
         -> /bin/gresource
         -> /bin/gsettings
-        -> /bin/gtk-builder-tool
-        -> /bin/gtk-encode-symbolic-svg
-        -> /bin/gtk-launch
-        -> /bin/gtk-query-settings
-        -> /bin/pkaction
-        -> /bin/pkcheck
-        -> /bin/pkgcli
-        -> /bin/pkttyagent
-libgpg-error.so.0 (14 execs)
+        -> /bin/mbimcli
+        -> /bin/mmcli
+        -> /bin/pkcon
+        -> /bin/pkmon
+        -> /bin/qmi-firmware-update
+        -> /bin/qmicli
+        -> /bin/udisksctl
+libdevmapper.so.1.02.1 (17 execs)
+        -> /bin/grub-editenv
+        -> /bin/grub-file
+        -> /bin/grub-fstest
+        -> /bin/grub-glue-efi
+        -> /bin/grub-menulst2cfg
+        -> /bin/grub-mkfont
+        -> /bin/grub-mkimage
+        -> /bin/grub-mklayout
+        -> /bin/grub-mknetdir
+        -> /bin/grub-mkpasswd-pbkdf2
+        -> /bin/grub-mkrelpath
+        -> /bin/grub-mkrescue
+        -> /bin/grub-mkstandalone
+        -> /bin/grub-mount
+        -> /bin/grub-render-label
+        -> /bin/grub-script-check
+        -> /bin/grub-syslinux2cfg
+liblzma.so.5 (14 execs)
+        -> /bin/dpkg-deb
+        -> /bin/grub-editenv
+        -> /bin/grub-mkimage
+        -> /bin/grub-mknetdir
+        -> /bin/grub-mkrescue
+        -> /bin/grub-mkstandalone
+        -> /bin/kmod
+        -> /bin/lzmainfo
+        -> /bin/mksquashfs
+        -> /bin/snapfuse
+        -> /bin/systemctl
+        -> /bin/unsquashfs
+        -> /bin/xz
+        -> /bin/zstd
+libgcrypt.so.20 (14 execs)
         -> /bin/dirmngr
         -> /bin/dirmngr-client
         -> /bin/gpg
         -> /bin/gpg-agent
         -> /bin/gpg-connect-agent
-        -> /bin/gpg-mail-tube
+        -> /bin/gpg-wks-client
+        -> /bin/gpgconf
+        -> /bin/gpgsm
+        -> /bin/gpgsplit
+        -> /bin/gpgtar
+        -> /bin/gpgv
+        -> /bin/kbxutil
+        -> /bin/ntfsdecrypt
+        -> /bin/systemctl
+libsmartcols.so.1 (13 execs)
+        -> /bin/column
+        -> /bin/findmnt
+        -> /bin/lsblk
+        -> /bin/lscpu
+        -> /bin/lsipc
+        -> /bin/lslocks
+        -> /bin/lslogins
+        -> /bin/lsmem
+        -> /bin/lsns
+        -> /bin/partx
+        -> /bin/prlimit
+        -> /bin/uuidparse
+        -> /bin/wdctl
+libblkid.so.1 (13 execs)
+        -> /bin/btrfs
+        -> /bin/btrfs-convert
+        -> /bin/btrfs-find-root
+        -> /bin/btrfs-image
+        -> /bin/btrfs-map-logical
+        -> /bin/btrfs-select-super
+        -> /bin/btrfstune
+        -> /bin/findmnt
+        -> /bin/lsblk
+        -> /bin/partx
+        -> /bin/systemctl
+        -> /bin/systemd-repart
+        -> /bin/udevadm
+libgpg-error.so.0 (13 execs)
+        -> /bin/dirmngr
+        -> /bin/dirmngr-client
+        -> /bin/gpg
+        -> /bin/gpg-agent
+        -> /bin/gpg-connect-agent
         -> /bin/gpg-wks-client
         -> /bin/gpgconf
         -> /bin/gpgsm
@@ -780,20 +1134,6 @@ libgpg-error.so.0 (14 execs)
         -> /bin/gpgv
         -> /bin/kbxutil
         -> /bin/pinentry-curses
-libgcrypt.so.20 (13 execs)
-        -> /bin/dirmngr
-        -> /bin/dirmngr-client
-        -> /bin/gpg
-        -> /bin/gpg-agent
-        -> /bin/gpg-connect-agent
-        -> /bin/gpg-mail-tube
-        -> /bin/gpg-wks-client
-        -> /bin/gpgconf
-        -> /bin/gpgsm
-        -> /bin/gpgsplit
-        -> /bin/gpgtar
-        -> /bin/gpgv
-        -> /bin/kbxutil
 libproc2.so.0 (12 execs)
         -> /bin/free
         -> /bin/pgrep
@@ -807,66 +1147,31 @@ libproc2.so.0 (12 execs)
         -> /bin/uptime
         -> /bin/vmstat
         -> /bin/w
-libgio-2.0.so.0 (11 execs)
-        -> /bin/appstreamcli
-        -> /bin/broadwayd
-        -> /bin/gapplication
-        -> /bin/gdbus
-        -> /bin/gio
-        -> /bin/glycin-thumbnailer
-        -> /bin/gresource
-        -> /bin/gsettings
-        -> /bin/gtk-encode-symbolic-svg
-        -> /bin/gtk-launch
-        -> /bin/pkgcli
-libfontconfig.so.1 (9 execs)
-        -> /bin/fc-cache
-        -> /bin/fc-cat
-        -> /bin/fc-conflist
-        -> /bin/fc-list
-        -> /bin/fc-match
-        -> /bin/fc-pattern
-        -> /bin/fc-query
-        -> /bin/fc-scan
-        -> /bin/fc-validate
-libsmartcols.so.1 (9 execs)
-        -> /bin/column
-        -> /bin/findmnt
-        -> /bin/lsblk
-        -> /bin/lscpu
-        -> /bin/lsipc
-        -> /bin/lslocks
-        -> /bin/lsns
-        -> /bin/partx
-        -> /bin/prlimit
-libassuan.so.9 (8 execs)
-        -> /bin/dirmngr
-        -> /bin/dirmngr-client
-        -> /bin/gpg
-        -> /bin/gpg-agent
-        -> /bin/gpg-connect-agent
-        -> /bin/gpg-wks-client
-        -> /bin/gpgsm
-        -> /bin/pinentry-curses
-libcap.so.2 (8 execs)
-        -> /bin/bwrap
-        -> /bin/ip
-        -> /bin/lnstat
-        -> /bin/netshaper
-        -> /bin/nstat
-        -> /bin/ping
-        -> /bin/rdma
-        -> /bin/ss
-ld-linux-x86-64.so.2 (8 execs)
-        -> /bin/coreutils
-        -> /bin/x86_64-linux-gnu-cpp-15
-        -> /bin/x86_64-linux-gnu-g++-15
-        -> /bin/x86_64-linux-gnu-gcc-15
-        -> /bin/x86_64-linux-gnu-gcov-15
-        -> /bin/x86_64-linux-gnu-gcov-dump-15
-        -> /bin/x86_64-linux-gnu-gcov-tool-15
-        -> /bin/x86_64-linux-gnu-lto-dump-15
-libmount.so.1 (8 execs)
+libuuid.so.1 (12 execs)
+        -> /bin/btrfs
+        -> /bin/btrfs-convert
+        -> /bin/btrfs-find-root
+        -> /bin/btrfs-image
+        -> /bin/btrfs-map-logical
+        -> /bin/btrfs-select-super
+        -> /bin/btrfstune
+        -> /bin/sbsiglist
+        -> /bin/sbvarsign
+        -> /bin/uuidgen
+        -> /bin/uuidparse
+        -> /bin/wget
+libacl.so.1 (10 execs)
+        -> /bin/cp
+        -> /bin/install
+        -> /bin/mv
+        -> /bin/rsync
+        -> /bin/sed
+        -> /bin/systemd-tmpfiles
+        -> /bin/tar
+        -> /bin/udevadm
+        -> /bin/vim.basic
+        -> /bin/vim.tiny
+libmount.so.1 (10 execs)
         -> /bin/eject
         -> /bin/findmnt
         -> /bin/lsblk
@@ -874,43 +1179,80 @@ libmount.so.1 (8 execs)
         -> /bin/lsns
         -> /bin/mount
         -> /bin/mountpoint
+        -> /bin/systemctl
+        -> /bin/systemd-mount
         -> /bin/umount
-libacl.so.1 (8 execs)
-        -> /bin/gnucp
-        -> /bin/gnuinstall
-        -> /bin/gnumv
-        -> /bin/rsync
-        -> /bin/sed
-        -> /bin/tar
-        -> /bin/vim.basic
-        -> /bin/vim.tiny
-libaudit.so.1 (8 execs)
+libudev.so.1 (10 execs)
+        -> /bin/btrfs
+        -> /bin/btrfs-convert
+        -> /bin/btrfs-find-root
+        -> /bin/btrfs-image
+        -> /bin/btrfs-map-logical
+        -> /bin/btrfs-select-super
+        -> /bin/btrfstune
+        -> /bin/findmnt
+        -> /bin/lsblk
+        -> /bin/lsusb
+libaudit.so.1 (10 execs)
         -> /bin/chage
         -> /bin/chfn
         -> /bin/chsh
         -> /bin/dbus-daemon
         -> /bin/gpasswd
+        -> /bin/lastlog
         -> /bin/login
+        -> /bin/newgrp
         -> /bin/passwd
-        -> /bin/sudo.ws
-libsystemd.so.0 (8 execs)
-        -> /bin/dbus-daemon
-        -> /bin/gnupinky
-        -> /bin/gnuusers
-        -> /bin/gnuwho
-        -> /bin/logger
-        -> /bin/tmux
-        -> /bin/w
-        -> /bin/wall
-libzstd.so.1 (7 execs)
+        -> /bin/sudo
+libapt-private.so.0.0 (9 execs)
+        -> /bin/apt
+        -> /bin/apt-cache
+        -> /bin/apt-cdrom
+        -> /bin/apt-config
+        -> /bin/apt-extracttemplates
+        -> /bin/apt-ftparchive
+        -> /bin/apt-get
+        -> /bin/apt-mark
+        -> /bin/apt-sortpkgs
+libapt-pkg.so.6.0 (9 execs)
+        -> /bin/apt
+        -> /bin/apt-cache
+        -> /bin/apt-cdrom
+        -> /bin/apt-config
+        -> /bin/apt-extracttemplates
+        -> /bin/apt-ftparchive
+        -> /bin/apt-get
+        -> /bin/apt-mark
+        -> /bin/apt-sortpkgs
+libassuan.so.0 (9 execs)
+        -> /bin/dirmngr
+        -> /bin/dirmngr-client
+        -> /bin/gpg
+        -> /bin/gpg-agent
+        -> /bin/gpg-connect-agent
+        -> /bin/gpg-wks-client
+        -> /bin/gpgsm
+        -> /bin/gpgv
+        -> /bin/pinentry-curses
+libcap.so.2 (8 execs)
+        -> /bin/ip
+        -> /bin/nstat
+        -> /bin/ping
+        -> /bin/rdma
+        -> /bin/ss
+        -> /bin/systemctl
+        -> /bin/systemd-hwdb
+        -> /bin/udevadm
+libzstd.so.1 (8 execs)
+        -> /bin/btrfs
         -> /bin/dpkg-deb
+        -> /bin/kmod
         -> /bin/mksquashfs
         -> /bin/rsync
+        -> /bin/systemctl
+        -> /bin/trace-cmd
         -> /bin/unsquashfs
-        -> /bin/x86_64-linux-gnu-as
-        -> /bin/x86_64-linux-gnu-lto-dump-15
-        -> /bin/x86_64-linux-gnu-readelf
-libman-2.13.1.so (7 execs)
+libman-2.12.0.so (7 execs)
         -> /bin/catman
         -> /bin/lexgrog
         -> /bin/man
@@ -918,42 +1260,57 @@ libman-2.13.1.so (7 execs)
         -> /bin/mandb
         -> /bin/manpath
         -> /bin/whatis
-libdbus-1.so.3 (7 execs)
-        -> /bin/dbus-daemon
-        -> /bin/dbus-launch
-        -> /bin/dbus-monitor
-        -> /bin/dbus-run-session
-        -> /bin/dbus-send
-        -> /bin/dbus-update-activation-environment
-        -> /bin/dbus-uuidgen
-libgprofng.so.0 (6 execs)
-        -> /bin/gprofng
-        -> /bin/gprofng-archive
-        -> /bin/gprofng-collect-app
-        -> /bin/gprofng-display-src
-        -> /bin/gprofng-display-text
-        -> /bin/gprofng-gmon
-libapt-private.so.0.0 (6 execs)
-        -> /bin/apt
-        -> /bin/apt-cache
-        -> /bin/apt-cdrom
-        -> /bin/apt-config
-        -> /bin/apt-get
-        -> /bin/apt-mark
-libapt-pkg.so.7.0 (6 execs)
-        -> /bin/apt
-        -> /bin/apt-cache
-        -> /bin/apt-cdrom
-        -> /bin/apt-config
-        -> /bin/apt-get
-        -> /bin/apt-mark
-liblzma.so.5 (6 execs)
-        -> /bin/dpkg-deb
-        -> /bin/lzmainfo
-        -> /bin/mksquashfs
-        -> /bin/snapfuse
-        -> /bin/unsquashfs
-        -> /bin/xz
+libreadline.so.8 (7 execs)
+        -> /bin/bc
+        -> /bin/gawk
+        -> /bin/gpg
+        -> /bin/gpg-connect-agent
+        -> /bin/gpgsm
+        -> /bin/ipmitool
+        -> /bin/openipmish
+libOpenIPMIposix.so.0 (7 execs)
+        -> /bin/ipmi_sim
+        -> /bin/ipmi_ui
+        -> /bin/ipmilan
+        -> /bin/openipmi_eventd
+        -> /bin/openipmicmd
+        -> /bin/openipmish
+        -> /bin/solterm
+libncursesw.so.6 (6 execs)
+        -> /bin/goaccess
+        -> /bin/htop
+        -> /bin/nano
+        -> /bin/pinentry-curses
+        -> /bin/slabtop
+        -> /bin/watch
+libgmodule-2.0.so.0 (6 execs)
+        -> /bin/gapplication
+        -> /bin/gdbus
+        -> /bin/gio
+        -> /bin/gresource
+        -> /bin/gsettings
+        -> /bin/vmtoolsd
+libisc-9.18.39-0ubuntu0.24.04.9-Ubuntu.so (6 execs)
+        -> /bin/delv
+        -> /bin/dig
+        -> /bin/host
+        -> /bin/mdig
+        -> /bin/nslookup
+        -> /bin/nsupdate
+libdns-9.18.39-0ubuntu0.24.04.9-Ubuntu.so (6 execs)
+        -> /bin/delv
+        -> /bin/dig
+        -> /bin/host
+        -> /bin/mdig
+        -> /bin/nslookup
+        -> /bin/nsupdate
+libvmtools.so.0 (6 execs)
+        -> /bin/vmhgfs-fuse
+        -> /bin/vmtoolsd
+        -> /bin/vmware-checkvm
+        -> /bin/vmware-hgfsclient
+        -> /bin/vmware-namespace-cmd
+        -> /bin/vmware-toolbox-cmd
 libpipeline.so.1 (6 execs)
         -> /bin/catman
         -> /bin/lexgrog
@@ -961,6 +1318,20 @@ libpipeline.so.1 (6 execs)
         -> /bin/man-recode
         -> /bin/mandb
         -> /bin/whatis
+libdbus-1.so.3 (6 execs)
+        -> /bin/dbus-daemon
+        -> /bin/dbus-monitor
+        -> /bin/dbus-run-session
+        -> /bin/dbus-send
+        -> /bin/dbus-update-activation-environment
+        -> /bin/dbus-uuidgen
+libsystemd.so.0 (6 execs)
+        -> /bin/dbus-daemon
+        -> /bin/dbus-run-session
+        -> /bin/logger
+        -> /bin/lslogins
+        -> /bin/tmux
+        -> /bin/w
 libpam.so.0 (6 execs)
         -> /bin/chfn
         -> /bin/chsh
@@ -968,47 +1339,47 @@ libpam.so.0 (6 execs)
         -> /bin/passwd
         -> /bin/screen
         -> /bin/su
-libreadline.so.8 (5 execs)
-        -> /bin/bc
-        -> /bin/gawk
-        -> /bin/gpg
-        -> /bin/gpg-connect-agent
-        -> /bin/gpgsm
-libncursesw.so.6 (5 execs)
-        -> /bin/htop
-        -> /bin/nano
-        -> /bin/pinentry-curses
-        -> /bin/slabtop
-        -> /bin/watch
-libgmodule-2.0.so.0 (5 execs)
-        -> /bin/gapplication
-        -> /bin/gdbus
-        -> /bin/gio
-        -> /bin/gresource
-        -> /bin/gsettings
-libapparmor.so.1 (5 execs)
-        -> /bin/aa-enabled
-        -> /bin/aa-exec
-        -> /bin/aa-features-abi
-        -> /bin/dbus-daemon
-        -> /bin/sudo.ws
-libbz2.so.1.0 (5 execs)
-        -> /bin/bzip2
-        -> /bin/dpkg-deb
-        -> /bin/gpg
-        -> /bin/gpgsplit
-        -> /bin/gpgv
-libcrypt.so.1 (5 execs)
-        -> /bin/gpasswd
-        -> /bin/passwd
-        -> /bin/perl
-        -> /bin/perl5.40.1
-        -> /bin/screen
+libisccfg-9.18.39-0ubuntu0.24.04.9-Ubuntu.so (5 execs)
+        -> /bin/delv
+        -> /bin/dig
+        -> /bin/host
+        -> /bin/nslookup
+        -> /bin/nsupdate
+libirs-9.18.39-0ubuntu0.24.04.9-Ubuntu.so (5 execs)
+        -> /bin/delv
+        -> /bin/dig
+        -> /bin/host
+        -> /bin/nslookup
+        -> /bin/nsupdate
+libbind9-9.18.39-0ubuntu0.24.04.9-Ubuntu.so (5 execs)
+        -> /bin/dig
+        -> /bin/host
+        -> /bin/mdig
+        -> /bin/nslookup
+        -> /bin/nsupdate
+libidn2.so.0 (5 execs)
+        -> /bin/dig
+        -> /bin/host
+        -> /bin/nslookup
+        -> /bin/ping
+        -> /bin/wget
 libpcre2-8.so.0 (5 execs)
         -> /bin/git
         -> /bin/git-shell
         -> /bin/grep
         -> /bin/scalar
+        -> /bin/wget
+libnpth.so.0 (5 execs)
+        -> /bin/dirmngr
+        -> /bin/gpg
+        -> /bin/gpg-agent
+        -> /bin/gpgsm
+        -> /bin/gpgv
+libssl.so.3 (5 execs)
+        -> /bin/VGAuthService
+        -> /bin/goaccess
+        -> /bin/openssl
+        -> /bin/tnftp
         -> /bin/wget
 libmd.so.0 (5 execs)
         -> /bin/dpkg
@@ -1016,214 +1387,334 @@ libmd.so.0 (5 execs)
         -> /bin/dpkg-divert
         -> /bin/dpkg-query
         -> /bin/dpkg-split
+libcrypt.so.1 (5 execs)
+        -> /bin/gpasswd
+        -> /bin/newgrp
+        -> /bin/perl
+        -> /bin/perl5.38.2
+        -> /bin/screen
+libOpenIPMI.so.0 (5 execs)
+        -> /bin/ipmi_ui
+        -> /bin/openipmi_eventd
+        -> /bin/openipmicmd
+        -> /bin/openipmish
+        -> /bin/solterm
+liblz4.so.1 (5 execs)
+        -> /bin/mksquashfs
+        -> /bin/rsync
+        -> /bin/systemctl
+        -> /bin/unsquashfs
+        -> /bin/zstd
 libpam_misc.so.0 (5 execs)
         -> /bin/chfn
         -> /bin/chsh
         -> /bin/login
         -> /bin/passwd
         -> /bin/su
-libnpth.so.0 (4 execs)
-        -> /bin/dirmngr
-        -> /bin/gpg
-        -> /bin/gpg-agent
-        -> /bin/gpgsm
-libmandb-2.13.1.so (4 execs)
+libedit.so.2 (4 execs)
+        -> /bin/nslookup
+        -> /bin/nsupdate
+        -> /bin/sftp
+        -> /bin/tnftp
+libpolkit-gobject-1.so.0 (4 execs)
+        -> /bin/pkaction
+        -> /bin/pkcheck
+        -> /bin/pkttyagent
+        -> /bin/udisksctl
+liblzo2.so.2 (4 execs)
+        -> /bin/btrfs
+        -> /bin/mksquashfs
+        -> /bin/snapfuse
+        -> /bin/unsquashfs
+libfuse3.so.3 (4 execs)
+        -> /bin/grub-mount
+        -> /bin/snapfuse
+        -> /bin/vmhgfs-fuse
+        -> /bin/vmware-vmblock-fuse
+libmandb-2.12.0.so (4 execs)
         -> /bin/catman
         -> /bin/man
         -> /bin/mandb
         -> /bin/whatis
-libgmp.so.10 (4 execs)
-        -> /bin/gawk
-        -> /bin/gnuexpr
-        -> /bin/gnufactor
-        -> /bin/x86_64-linux-gnu-lto-dump-15
-libmnl.so.0 (4 execs)
-        -> /bin/ip
-        -> /bin/netshaper
-        -> /bin/rdma
-        -> /bin/ss
-libksba.so.8 (3 execs)
-        -> /bin/dirmngr
-        -> /bin/gpgsm
-        -> /bin/kbxutil
-libblkid.so.1 (3 execs)
-        -> /bin/findmnt
-        -> /bin/lsblk
-        -> /bin/partx
-libpolkit-gobject-1.so.0 (3 execs)
-        -> /bin/pkaction
+libcom_err.so.2 (4 execs)
+        -> /bin/btrfs-convert
+        -> /bin/chattr
+        -> /bin/inetutils-telnet
+        -> /bin/lsattr
+libOpenIPMIutils.so.0 (4 execs)
+        -> /bin/ipmi_sim
+        -> /bin/ipmi_ui
+        -> /bin/ipmilan
+        -> /bin/openipmish
+libpopt.so.0 (4 execs)
+        -> /bin/ipmi_sim
+        -> /bin/ipmilan
+        -> /bin/rsync
+        -> /bin/whiptail
+libnuma.so.1 (4 execs)
+        -> /bin/memhog
+        -> /bin/migratepages
+        -> /bin/migspeed
+        -> /bin/numactl
+libbz2.so.1.0 (4 execs)
+        -> /bin/dpkg-deb
+        -> /bin/gpg
+        -> /bin/gpgsplit
+        -> /bin/gpgv
+libattr.so.1 (3 execs)
+        -> /bin/cp
+        -> /bin/install
+        -> /bin/mv
+libpolkit-agent-1.so.0 (3 execs)
         -> /bin/pkcheck
         -> /bin/pkttyagent
+        -> /bin/udisksctl
+libpci.so.3 (3 execs)
+        -> /bin/gpu-manager
+        -> /bin/lspci
+        -> /bin/setpci
+libkmod.so.2 (3 execs)
+        -> /bin/gpu-manager
+        -> /bin/lspci
+        -> /bin/udevadm
 libgdbm.so.6 (3 execs)
         -> /bin/catman
         -> /bin/mandb
         -> /bin/whatis
-liblz4.so.1 (3 execs)
-        -> /bin/mksquashfs
-        -> /bin/rsync
-        -> /bin/unsquashfs
-libgtk-3.so.0 (3 execs)
-        -> /bin/gtk-builder-tool
-        -> /bin/gtk-launch
-        -> /bin/gtk-query-settings
-libgdk-3.so.0 (3 execs)
-        -> /bin/gtk-builder-tool
-        -> /bin/gtk-encode-symbolic-svg
-        -> /bin/gtk-launch
-libattr.so.1 (3 execs)
-        -> /bin/gnucp
-        -> /bin/gnuinstall
-        -> /bin/gnumv
-liblzo2.so.2 (3 execs)
-        -> /bin/mksquashfs
-        -> /bin/snapfuse
-        -> /bin/unsquashfs
-libbsd.so.0 (3 execs)
-        -> /bin/gpasswd
-        -> /bin/nc.openbsd
-        -> /bin/passwd
-libsudo_util.so.0 (3 execs)
-        -> /bin/cvtsudoers.ws
-        -> /bin/sudo.ws
-        -> /bin/sudoreplay.ws
 libtic.so.6 (3 execs)
         -> /bin/infocmp
         -> /bin/tic
         -> /bin/toe
-libX11.so.6 (2 execs)
-        -> /bin/dbus-launch
-        -> /bin/xauth
-libudev.so.1 (2 execs)
-        -> /bin/findmnt
-        -> /bin/lsblk
-libelf.so.1 (2 execs)
-        -> /bin/gresource
-        -> /bin/ip
-libjansson.so.4 (2 execs)
-        -> /bin/pkgcli
-        -> /bin/x86_64-linux-gnu-ld.bfd
-libsframe.so.3 (2 execs)
-        -> /bin/x86_64-linux-gnu-objdump
-        -> /bin/x86_64-linux-gnu-readelf
-libtirpc.so.3 (2 execs)
-        -> /bin/lsof
-        -> /bin/ss
-libmpfr.so.6 (2 execs)
-        -> /bin/gawk
-        -> /bin/x86_64-linux-gnu-lto-dump-15
-libctf.so.0 (2 execs)
-        -> /bin/x86_64-linux-gnu-ld.bfd
-        -> /bin/x86_64-linux-gnu-objdump
-libpopt.so.0 (2 execs)
-        -> /bin/rsync
-        -> /bin/whiptail
-libnettle.so.8 (2 execs)
-        -> /bin/chronyc
-        -> /bin/wget
-libedit.so.2 (2 execs)
-        -> /bin/chronyc
-        -> /bin/sftp
-libresolv.so.2 (2 execs)
-        -> /bin/nc.openbsd
-        -> /bin/tmux
-libbpf.so.1 (2 execs)
-        -> /bin/ip
-        -> /bin/ss
-libexpat.so.1 (2 execs)
-        -> /bin/dbus-daemon
-        -> /bin/python3.14
-libcap-ng.so.0 (2 execs)
-        -> /bin/dbus-daemon
-        -> /bin/setpriv
-libidn2.so.0 (2 execs)
-        -> /bin/ping
-        -> /bin/wget
-libgnutls.so.30 (2 execs)
+libksba.so.8 (3 execs)
         -> /bin/dirmngr
-        -> /bin/wget
-libpolkit-agent-1.so.0 (2 execs)
-        -> /bin/pkcheck
-        -> /bin/pkttyagent
+        -> /bin/gpgsm
+        -> /bin/kbxutil
+libsudo_util.so.0 (3 execs)
+        -> /bin/cvtsudoers
+        -> /bin/sudo
+        -> /bin/sudoreplay
+libfwupd.so.3 (3 execs)
+        -> /bin/dbxtool
+        -> /bin/fwupdmgr
+        -> /bin/fwupdtool
+libfwupdplugin.so (3 execs)
+        -> /bin/dbxtool
+        -> /bin/fwupdmgr
+        -> /bin/fwupdtool
+libmbim-glib.so.4 (3 execs)
+        -> /bin/mbimcli
+        -> /bin/qmi-firmware-update
+        -> /bin/qmicli
+libmnl.so.0 (3 execs)
+        -> /bin/ip
+        -> /bin/rdma
+        -> /bin/ss
+libgmp.so.10 (3 execs)
+        -> /bin/expr
+        -> /bin/factor
+        -> /bin/gawk
+libefivar.so.1 (3 execs)
+        -> /bin/grub-mknetdir
+        -> /bin/grub-mkrescue
+        -> /bin/grub-mkstandalone
+libefiboot.so.1 (3 execs)
+        -> /bin/grub-mknetdir
+        -> /bin/grub-mkrescue
+        -> /bin/grub-mkstandalone
+libbpf.so.1 (3 execs)
+        -> /bin/bpftrace
+        -> /bin/bpftrace-aotrt
+        -> /bin/ip
+libkrb5.so.3 (2 execs)
+        -> /bin/inetutils-telnet
+        -> /bin/nsupdate
+libfwupdutil.so (2 execs)
+        -> /bin/fwupdmgr
+        -> /bin/fwupdtool
+libjson-glib-1.0.so.0 (2 execs)
+        -> /bin/fwupdmgr
+        -> /bin/fwupdtool
 libe2p.so.2 (2 execs)
         -> /bin/chattr
         -> /bin/lsattr
-libcom_err.so.2 (2 execs)
-        -> /bin/chattr
-        -> /bin/lsattr
-libgdk_pixbuf-2.0.so.0 (2 execs)
-        -> /bin/gtk-encode-symbolic-svg
-        -> /bin/gtk4-update-icon-cache
+libIPMIlanserv.so.0 (2 execs)
+        -> /bin/ipmi_sim
+        -> /bin/ipmilan
 libcryptsetup.so.12 (2 execs)
         -> /bin/systemd-cryptenroll
         -> /bin/systemd-cryptsetup
+libvgauth.so.0 (2 execs)
+        -> /bin/vmware-alias-import
+        -> /bin/vmware-vgauth-cmd
+libqmi-glib.so.5 (2 execs)
+        -> /bin/qmi-firmware-update
+        -> /bin/qmicli
+libgudev-1.0.so.0 (2 execs)
+        -> /bin/mmcli
+        -> /bin/qmi-firmware-update
+libpackagekit-glib2.so.18 (2 execs)
+        -> /bin/pkcon
+        -> /bin/pkmon
+libexpat.so.1 (2 execs)
+        -> /bin/dbus-daemon
+        -> /bin/python3.12
+libcap-ng.so.0 (2 execs)
+        -> /bin/dbus-daemon
+        -> /bin/setpriv
+libapparmor.so.1 (2 execs)
+        -> /bin/dbus-daemon
+        -> /bin/sudo
+libelf.so.1 (2 execs)
+        -> /bin/gresource
+        -> /bin/ip
+libusb-1.0.so.0 (2 execs)
+        -> /bin/lsusb
+        -> /bin/usbhid-dump
+libxml2.so.2 (2 execs)
+        -> /bin/VGAuthService
+        -> /bin/update-mime-database
+libbcc_bpf.so.0 (2 execs)
+        -> /bin/bpftrace
+        -> /bin/bpftrace-aotrt
+libdw.so.1 (2 execs)
+        -> /bin/bpftrace
+        -> /bin/bpftrace-aotrt
+libresolv.so.2 (2 execs)
+        -> /bin/nc.openbsd
+        -> /bin/tmux
+libgnutls.so.30 (2 execs)
+        -> /bin/dirmngr
+        -> /bin/ntfsdecrypt
+libutempter.so.0 (2 execs)
+        -> /bin/screen
+        -> /bin/tmux
+libnetsnmp.so.40 (2 execs)
+        -> /bin/ipmi_ui
+        -> /bin/openipmish
+libjq.so.1 (1 execs)
+        -> /bin/jq
+libsodium.so.23 (1 execs)
+        -> /bin/vim.basic
+libgpm.so.2 (1 execs)
+        -> /bin/vim.basic
+libpython3.12.so.1.0 (1 execs)
+        -> /bin/vim.basic
+libdb-5.3.so (1 execs)
+        -> /bin/apt-ftparchive
+libnl-3.so.200 (1 execs)
+        -> /bin/htop
+libnl-genl-3.so.200 (1 execs)
+        -> /bin/htop
+libfreetype.so.6 (1 execs)
+        -> /bin/grub-mkfont
+libhgfs.so.0 (1 execs)
+        -> /bin/vmware-hgfsclient
+libperl.so.5.38 (1 execs)
+        -> /bin/perl5.38-x86_64-linux-gnu
+libmaxminddb.so.0 (1 execs)
+        -> /bin/goaccess
+libtirpc.so.3 (1 execs)
+        -> /bin/lsof
+libguestlib.so.0 (1 execs)
+        -> /bin/vmware-toolbox-cmd
+libsigsegv.so.2 (1 execs)
+        -> /bin/gawk
+libmpfr.so.6 (1 execs)
+        -> /bin/gawk
+libxmlsec1-openssl.so.1 (1 execs)
+        -> /bin/VGAuthService
+libxmlsec1.so.1 (1 execs)
+        -> /bin/VGAuthService
+libsqlite3.so.0 (1 execs)
+        -> /bin/gpg
+libtcl8.6.so (1 execs)
+        -> /bin/tclsh8.6
+libclang-18.so.18 (1 execs)
+        -> /bin/bpftrace
+libLLVM.so.18.1 (1 execs)
+        -> /bin/bpftrace
+libbsd.so.0 (1 execs)
+        -> /bin/nc.openbsd
+libjansson.so.4 (1 execs)
+        -> /bin/mtr
+libncurses.so.6 (1 execs)
+        -> /bin/mtr
+libunwind-ptrace.so.0 (1 execs)
+        -> /bin/strace
+libunwind-x86_64.so.8 (1 execs)
+        -> /bin/strace
+libtraceevent.so.1 (1 execs)
+        -> /bin/trace-cmd
+libtracefs.so.1 (1 execs)
+        -> /bin/trace-cmd
+libfdisk.so.1 (1 execs)
+        -> /bin/systemd-repart
+libmagic.so.1 (1 execs)
+        -> /bin/file
+libk5crypto.so.3 (1 execs)
+        -> /bin/inetutils-telnet
+libdrm.so.2 (1 execs)
+        -> /bin/gpu-manager
+libupower-glib.so.3 (1 execs)
+        -> /bin/upower
+libX11.so.6 (1 execs)
+        -> /bin/xauth
 libXau.so.6 (1 execs)
         -> /bin/xauth
 libXext.so.6 (1 execs)
         -> /bin/xauth
 libXmuu.so.1 (1 execs)
         -> /bin/xauth
-libpackagekit-glib2.so.18 (1 execs)
-        -> /bin/pkgcli
-libctf-nobfd.so.0 (1 execs)
-        -> /bin/x86_64-linux-gnu-readelf
-libopcodes-2.46-system.so (1 execs)
-        -> /bin/x86_64-linux-gnu-objdump
-libxxhash.so.0 (1 execs)
-        -> /bin/rsync
-libappstream.so.5 (1 execs)
-        -> /bin/appstreamcli
-libglycin-2.so.0 (1 execs)
-        -> /bin/glycin-thumbnailer
-libwayland-client.so.0 (1 execs)
-        -> /bin/ubuntu-insights
-libsqlite3.so.0 (1 execs)
-        -> /bin/gpg
-libperl.so.5.40 (1 execs)
-        -> /bin/perl5.40-x86_64-linux-gnu
-libfuse3.so.4 (1 execs)
-        -> /bin/snapfuse
-libsodium.so.23 (1 execs)
-        -> /bin/vim.basic
-libgpm.so.2 (1 execs)
-        -> /bin/vim.basic
-libpython3.14.so.1.0 (1 execs)
-        -> /bin/vim.basic
-libcairo.so.2 (1 execs)
-        -> /bin/broadwayd
-libuuid.so.1 (1 execs)
-        -> /bin/wget
-libpsl.so.5 (1 execs)
-        -> /bin/wget
-libuchardet.so.0 (1 execs)
-        -> /bin/preconv
-libcurl.so.4 (1 execs)
-        -> /bin/curl
-libsystemd-core-259.so (1 execs)
-        -> /bin/systemd-analyze
-libmagic.so.1 (1 execs)
-        -> /bin/file
-libssl.so.3 (1 execs)
-        -> /bin/openssl
-libevent_core-2.1.so.7 (1 execs)
-        -> /bin/tmux
-libjemalloc.so.2 (1 execs)
-        -> /bin/tmux
-libldap.so.2 (1 execs)
-        -> /bin/dirmngr
-liblber.so.2 (1 execs)
-        -> /bin/dirmngr
-libisl.so.23 (1 execs)
-        -> /bin/x86_64-linux-gnu-lto-dump-15
-libmpc.so.3 (1 execs)
-        -> /bin/x86_64-linux-gnu-lto-dump-15
-libfreetype.so.6 (1 execs)
-        -> /bin/fc-validate
-libgssapi_krb5.so.2 (1 execs)
-        -> /bin/ssh
-libxml2.so.16 (1 execs)
-        -> /bin/update-mime-database
 libnewt.so.0.52 (1 execs)
         -> /bin/whiptail
 libslang.so.2 (1 execs)
         -> /bin/whiptail
+libsystemd-core-255.so (1 execs)
+        -> /bin/systemd-analyze
+libseccomp.so.2 (1 execs)
+        -> /bin/systemd-analyze
+libldap.so.2 (1 execs)
+        -> /bin/dirmngr
+liblber.so.2 (1 execs)
+        -> /bin/dirmngr
+libOpenIPMIui.so.1 (1 execs)
+        -> /bin/ipmi_ui
+libfreeipmi.so.17 (1 execs)
+        -> /bin/ipmitool
+libpcap.so.0.8 (1 execs)
+        -> /bin/tcpdump
+libply.so.5 (1 execs)
+        -> /bin/plymouth
+libqrtr-glib.so.0 (1 execs)
+        -> /bin/qmicli
+libcurl.so.4 (1 execs)
+        -> /bin/curl
+libappstream.so.5 (1 execs)
+        -> /bin/appstreamcli
+libgd.so.3 (1 execs)
+        -> /bin/memusagestat
+libgssapi_krb5.so.2 (1 execs)
+        -> /bin/ssh
+libext2fs.so.2 (1 execs)
+        -> /bin/btrfs-convert
+libreiserfscore.so.0 (1 execs)
+        -> /bin/btrfs-convert
+libxxhash.so.0 (1 execs)
+        -> /bin/rsync
+libmm-glib.so.0 (1 execs)
+        -> /bin/mmcli
+libuchardet.so.0 (1 execs)
+        -> /bin/preconv
+libpsl.so.5 (1 execs)
+        -> /bin/wget
+libudisks2.so.0 (1 execs)
+        -> /bin/udisksctl
+libfwupdengine.so (1 execs)
+        -> /bin/fwupdtool
+libxmlb.so.2 (1 execs)
+        -> /bin/fwupdtool
+libOpenIPMIcmdlang.so.0 (1 execs)
+        -> /bin/openipmish
+libevent_core-2.1.so.7 (1 execs)
+        -> /bin/tmux
 

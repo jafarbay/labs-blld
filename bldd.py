@@ -13,6 +13,26 @@ ARCH_MAP = {
     'EM_AARCH64': 'aarch64'
 }
 
+# флаг PIE из DT_FLAGS_1
+DF_1_PIE = 0x08000000
+
+def is_executable(elffile):
+    # обычный исполняемый файл
+    if elffile.header['e_type'] == 'ET_EXEC':
+        return True
+    # .o, core и остальное не подходит
+    if elffile.header['e_type'] != 'ET_DYN':
+        return False
+
+    # ET_DYN бывает и у программ (PIE) и у .so
+    # у программ компоновщик ставит флаг PIE в DT_FLAGS_1
+    for segment in elffile.iter_segments():
+        if segment.header['p_type'] == 'PT_DYNAMIC':
+            for tag in segment.iter_tags():
+                if tag.entry.d_tag == 'DT_FLAGS_1' and tag.entry.d_val & DF_1_PIE:
+                    return True
+    return False
+
 def analyze_elf(file_path):
     # читаем elf, берем архитектуру и библиотеки из DT_NEEDED
     needed_libs = []
@@ -20,6 +40,10 @@ def analyze_elf(file_path):
     try:
         with open(file_path, 'rb') as f:
             elffile = ELFFile(f)
+            # .so пропускаем, нужны только исполняемые
+            if not is_executable(elffile):
+                return None, None
+
             elf_arch = elffile.header['e_machine']
             arch = ARCH_MAP.get(elf_arch, elf_arch)
 
@@ -35,7 +59,7 @@ def analyze_elf(file_path):
         return None, None
     return arch, needed_libs
 
-def scan_directory(search_dir, target_archs):
+def scan_directory(search_dir, target_archs, target_libs):
     # обходим папку, собираем arch -> lib -> список файлов
     arch_to_libs = defaultdict(lambda: defaultdict(list))
 
@@ -44,6 +68,9 @@ def scan_directory(search_dir, target_archs):
             full_path = os.path.join(root, file)
             if os.path.islink(full_path):
                 continue
+            # сокеты, пайпы и устройства не открываем
+            if not os.path.isfile(full_path):
+                continue
 
             arch, libs = analyze_elf(full_path)
             if arch and libs:
@@ -51,6 +78,9 @@ def scan_directory(search_dir, target_archs):
                 if target_archs and arch not in target_archs:
                     continue
                 for lib in libs:
+                    # если задан --lib, берем только указанные библиотеки
+                    if target_libs and lib not in target_libs:
+                        continue
                     arch_to_libs[arch][lib].append(full_path)
     return arch_to_libs
 
@@ -84,6 +114,7 @@ def main():
 Примеры использования:
   python3 bldd.py -d /bin -o report.txt
   python3 bldd.py --dir /bin --arch x86_64 aarch64 --output report.txt
+  python3 bldd.py -d /usr/bin -l libz.so.1 libm.so.6 -o report.txt
         """
     )
     parser.add_argument('-d', '--dir', required=True, metavar="ДИРЕКТОРИЯ", 
@@ -93,6 +124,8 @@ def main():
     parser.add_argument('-a', '--arch', nargs='+', choices=['x86', 'x86_64', 'armv7', 'aarch64'],
                         metavar="АРХИТЕКТУРА",
                         help="Фильтр по архитектурам: x86, x86_64, armv7, aarch64 (можно несколько через пробел)")
+    parser.add_argument('-l', '--lib', nargs='+', metavar="БИБЛИОТЕКА",
+                        help="Искать только указанные библиотеки, имя или путь (например, libc.so.6)")
 
     # если запустили без аргументов
     if len(sys.argv) == 1:
@@ -102,8 +135,18 @@ def main():
 
     args = parser.parse_args()
 
+    if not os.path.isdir(args.dir):
+        print(f"[!] Ошибка: директория не найдена: {args.dir}", file=sys.stderr)
+        sys.exit(1)
+
+    # в DT_NEEDED лежит только имя, поэтому путь отбрасываем
+    target_libs = []
+    if args.lib:
+        for lib in args.lib:
+            target_libs.append(os.path.basename(lib))
+
     print(f"[*] Сканирование директории: {args.dir}")
-    result_data = scan_directory(args.dir, args.arch)
+    result_data = scan_directory(args.dir, args.arch, target_libs)
 
     print(f"[*] Генерация отчета в: {args.output}")
     generate_report(result_data, args.dir, args.output)
